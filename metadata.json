@@ -1,0 +1,6 @@
+{
+  "name": "AttendFlow",
+  "description": "Smart Internship Attendance Management System with role-based access, QR check-in, leave tracking, and analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
